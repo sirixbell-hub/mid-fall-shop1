@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ชำระเงิน | Mid Fall</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/checkout.css">
+</head>
+
+<body>
+
+<h2>👛 ชำระเงิน</h2>
+
+<!-- ปุ่มชำระเงิน -->
+<div class="checkout-buttons">
+  <button onclick="payBank()">ชำระผ่านธนาคาร</button>
+  <button onclick="payCOD()">เก็บเงินปลายทาง</button>
+  <button onclick="goHome()">กลับหน้าแรก</button>
+  <button onclick="goToCart()">กลับหน้าตะกร้า</button>
+</div>
+
+<!-- ที่อยู่จัดส่ง -->
+<div class="delivery-container">
+  <h2>ที่อยู่จัดส่ง</h2>
+
+  <input type="text" id="name" placeholder="ชื่อผู้รับ">
+  <input type="text" id="address" placeholder="ที่อยู่">
+  <input type="text" id="phone" placeholder="เบอร์โทร">
+
+  <button onclick="saveDelivery()">บันทึกที่อยู่</button>
+</div>
+
+<!-- 🔽 QR PromptPay -->
+<div id="bank-qr" style="display:none; text-align:center; margin-top:30px;">
+  <h3> สแกนเพื่อชำระเงิน (PromptPay)</h3>
+
+  <canvas id="qr-canvas"></canvas>
+
+  <p id="total-price" style="font-size:18px; font-weight:bold;"></p>
+
+  <button onclick="confirmBankPayment()">✅ ฉันชำระเงินแล้ว</button>
+</div>
+
+<!-- QR Generator -->
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+
+<!-- JS -->
+<script src="./js/cart.js"></script>
+<script src="./js/products.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/checkout.js"></script>
+
+</body>
+</html>

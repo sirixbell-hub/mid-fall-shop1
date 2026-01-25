@@ -1,0 +1,211 @@
+/* Container และ Grid */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}/* Container และ Grid */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+  background-color: #f5f1ec; /* ครีมอุ่น */
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(62, 47, 36, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(62, 47, 36, 0.35);
+}
+
+/* รูปสินค้า */
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+/* ชื่อสินค้า */
+.product-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #3e2f24; /* น้ำตาลเข้ม */
+  flex-grow: 1;
+}
+
+/* ราคา */
+.product-card .price {
+  font-weight: bold;
+  font-size: 20px;
+  color: #b85c2a; /* ส้มอิฐ */
+  margin-bottom: 14px;
+}
+
+/* ปุ่มเพิ่มตะกร้า */
+.product-card button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: #8d4b2d; /* น้ำตาลไม้ */
+  color: #fdfaf6;
+  font-weight: bold;
+  border: none;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.product-card button:hover {
+  background-color: #6b3a21; /* เข้มขึ้น */
+  transform: scale(1.05);
+}
+
+/* สินค้าลอยเข้าไอคอน */
+.flying-img {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  border-radius: 14px;
+  pointer-events: none;
+  transition: transform 0.8s ease, opacity 0.8s ease;
+  z-index: 9999;
+  box-shadow: 0 10px 25px rgba(62, 47, 36, 0.4);
+}
+
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Product Card */
+.product-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.product-card .price {
+  font-weight: bold;
+  font-size: 20px;
+  color: #b85c2a;
+  margin-bottom: 12px;
+}
+
+/* ปุ่มเพิ่มตะกร้า */
+.product-card button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: #c47a3c;
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: 0.2s, transform 0.2s;
+}
+
+.product-card button:hover {
+  background-color: #7a4c26;
+  transform: scale(1.05);
+}
+.product-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  display: flex;             /* ใช้ Flexbox */
+  flex-direction: column;    /* จัดแนวตั้ง */
+  justify-content: space-between; /* ดันปุ่มลงด้านล่าง */
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+  flex-grow: 1; /* ให้ชื่อสินค้าขยายพื้นที่ได้ */
+}
+
+.product-card .price {
+  font-weight: bold;
+  font-size: 20px;
+  color: #a24a0a;
+  margin-bottom: 12px;
+}
+
+.product-card button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: #b76b35;
+  color: white;
+  font-weight: bold;
+  border: none;
+  transition: 0.2s, transform 0.2s;
+}
+
+/* สินค้าลอยเข้าไอคอน */
+.flying-img {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  pointer-events: none;
+  transition: transform 0.8s ease, opacity 0.8s ease;
+  z-index: 9999;
+}
+.promo-banner {
+  font-size: 22px;        /* 🔥 ขนาดตัวใหญ่ขึ้น */
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,92 @@
+header {
+  background: linear-gradient(90deg, #3e2723, #8d4b2d);
+  /* น้ำตาลเข้ม → น้ำตาลไม้ */
+  color: #f5f1ec;
+  padding: 16px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(62, 47, 36, 0.4);
+}
+
+/* ชื่อร้าน */
+header h1 {
+  font-size: 28px;
+  cursor: pointer;
+  color: #fdfaf6;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+/* เมนูด้านขวา */
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ปุ่ม */
+header nav button {
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  background-color: #8d4b2d; /* น้ำตาลไม้ */
+  color: #fdfaf6;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+header nav button:hover {
+  background-color: #6b3a21;
+  transform: translateY(-2px);
+}
+
+/* ช่องค้นหา */
+header nav input[type="text"] {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #cbb8a6;
+  background-color: #f5f1ec;
+  color: #3e2f24;
+}
+
+header nav input[type="text"]::placeholder {
+  color: #8a7a6d;
+}
+
+/* ไอคอนตะกร้า */
+header nav .cart-icon {
+  position: relative;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 14px;
+  background: #f5f1ec;
+  color: #6b3a21;
+  box-shadow: 0 6px 16px rgba(62, 47, 36, 0.45);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+header nav .cart-icon:hover {
+  transform: scale(1.15);
+  background: #e8ded3;
+  box-shadow: 0 8px 22px rgba(62, 47, 36, 0.55);
+}
+
+/* ตัวเลขจำนวนสินค้า */
+header nav #cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: #b85c2a; /* ส้มอิฐ */
+  color: #fdfaf6;
+  border-radius: 50%;
+  padding: 3px 8px;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.35);
+}

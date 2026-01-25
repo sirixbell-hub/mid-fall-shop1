@@ -1,0 +1,42 @@
+.login-wrapper{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-box{
+  background:#c47a3c;
+  width:360px;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+}
+
+.login-box input{
+  width:90%;
+  padding:14px;
+  margin-bottom:14px;
+  border-radius:12px;
+  border:1px solid #c47a3c;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* ระยะห่างระหว่างปุ่ม */
+  margin-top: 10px;
+}
+.login-box button {
+  background: #ffffff;    /* สีขาว */
+  border: 1px solid #ccc;
+  padding: 8px 15px;      /* ขนาดความกว้าง-สูงของปุ่ม */
+  border-radius: 5px;     /* ความมนของมุม */
+  cursor: pointer;        /* เปลี่ยนเมาส์เป็นรูปมือเมื่อชี้ */
+  font-family: inherit;   /* ใช้ฟอนต์เดียวกับตัวอักษรหลัก */
+}
+
+/* เมื่อเอาเมาส์ไปวางบนปุ่ม ให้สีเปลี่ยนเล็กน้อย */
+.login-box button:hover {
+  background: #f0f0f0;
+}

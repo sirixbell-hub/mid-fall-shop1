@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Mid Fall</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+
+<header>
+  <!-- ชื่อร้าน -->
+  <h1 onclick="goHome()" style="cursor:pointer;">Mid Fall</h1>
+
+  <!-- เมนู -->
+  <nav>
+    <button id="login-btn" onclick="location.href='./login.html'">ล็อกอิน</button>
+    <button id="logout-btn" onclick="logout()" style="display:none;">ออกจากระบบ</button>
+    <button onclick="goToPurchaseHistory()">ประวัติการซื้อ</button>
+
+    <input type="text" id="search" placeholder="ค้นหาสินค้า">
+    <button onclick="searchProduct()">ค้นหา</button>
+
+    <span class="cart-icon" onclick="goToCart()">
+      🛒 <span id="cart-count">0</span>
+    </span>
+  </nav>
+</header>
+<!-- โปรโมชั่น -->
+<div id="promo-banner" style="
+  text-align:center;
+  padding:12px;
+  background:#f5f1ec;
+  color:#6b3a21;
+  font-weight:bold;
+  display:none;
+">
+</div>
+
+<!-- เนื้อหา -->
+<div class="container">
+  <div class="product-grid" id="product-list">
+    <!-- render ด้วย JS -->
+  </div>
+</div>
+<div id="promo-banner" class="promo-banner"></div>
+<!-- JavaScript -->
+<script src="./js/products.js"></script>
+<script src="./js/cart.js"></script>
+<script src="./js/search.js"></script>
+<script src="./js/common.js"></script>
+<script src="./js/auth.js"></script>
+
+<script>
+  renderProducts();
+  updateCartCount();
+</script>
+<script>
+  renderProducts();
+  updateCartCount();
+  showDiscountBanner();
+
+  function showDiscountBanner(){
+    const banner = document.getElementById("promo-banner");
+    const discountUsed = localStorage.getItem("discountUsed") === "true";
+
+    if(discountUsed){
+      banner.innerText = "🎟️ คุณใช้สิทธิ์ส่วนลด 20% ไปแล้ว";
+      banner.style.display = "block";
+    } else {
+      banner.innerText = " ช็อปสไตล์ที่สมดุล... ในแบบคุณ ลด 20% เมื่อซื้อครบ 100 บาท (1 สิทธิ์ต่อผู้ใช้)";
+      banner.style.display = "block";
+    }
+  }
+</script>
+
+</body>
+</html>

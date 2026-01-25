@@ -1,0 +1,15 @@
+:root {
+  /* Nordic / Rustic color palette */
+  --bg: linear-gradient(135deg, #6b4f3f, #c47a3c);
+  /* น้ำตาลไม้ → ส้มอิฐ */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  font-family: 'Segoe UI', 'Noto Sans Thai', sans-serif;
+  color: #f5f1ec; /* ครีมอ่อน อ่านง่าย */
+}
+
